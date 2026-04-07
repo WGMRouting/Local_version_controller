@@ -1,0 +1,4 @@
+test_version.py
+# Python cache files
+__pycache__/
+*.pyc
